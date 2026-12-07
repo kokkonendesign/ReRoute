@@ -1,0 +1,1 @@
+"bookings\_text": "\[Booking 1: Train\] VR IC 45 Helsinki Central \-\> Tampere, 2026-12-08 14:00-15:40, Ref: VR-884920 (€29.90)\\n\[Booking 2: Hotel\] Lapland Hotels Arena Tampere, Check-in 2026-12-08 16:00-22:00 (notify if after 22:00), Ref: LHA-55102 (€145)\\n\[Booking 3: Flight\] Finnair AY 314 TMP-\>HEL 14:30-15:15, AY 041 HEL-\>ICN 17:30, 2026-12-09, Ref: FN-9921X"

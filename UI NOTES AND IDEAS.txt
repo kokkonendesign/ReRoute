@@ -1,0 +1,37 @@
+UI descriptions
+
+
+On the layout landing page there should be a centered chatbox where the user can write queries. 
+The page should also show the user's saved trip with these details, format them readably:
+
+[Booking 1: Hotel]
+Property: Lapland Hotels Arena, Tampere
+Check-in: 2026-12-08 (16:00 - 22:00. IMPORTANT: Notify front desk if arriving after 22:00 to avoid no-show cancellation)
+Check-out: 2026-12-09 (12:00)
+Booking Ref: LHA-55102 | Status: Prepaid (€145)
+
+When the user types cancelled into the query, the chat should always reply:
+
+I WILL HELP YOU. TAKE IT EASY.
+
+And include two buttons then underneath the chat:
+
+Button 1: DRAFT EMAIL?
+Button 2: GIVE OPTIONS? (with recommendations)
+
+When the user clicks draft email, give an answer that details the cancellation.
+
+When the user clicks button 2, give the following options in the same format as the user's own trip:
+
+[Booking 2: Hotel]
+Property: Hotel Arcada, Tampere
+Check-in: 2026-12-08 (16:00 - 22:00. IMPORTANT: No reservation needed)
+Check-out: 2026-12-09 (12:00)
+Booking Ref: LTH-55102 | Status: Prepaid (€245)
+
+[Booking 2: Hotel]
+Property: Hotel Metso, Tampere
+Check-in: 2026-12-08 (16:00 - 22:00. IMPORTANT: No luggage cloak)
+Check-out: 2026-12-09 (12:00)
+Booking Ref: LHA-55102 | Status: Prepaid (€145)
+
