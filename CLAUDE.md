@@ -12,7 +12,7 @@ Hackathon prototype: a travel assistant for when a trip breaks. See README.md fo
   - `src/lib/chat.ts` — creates the server trip on first use, re-creates it on 404, sends time/place/language and a short transcript inside `message`.
   - `src/lib/parse.ts` — reads pasted bookings in the browser for the Trips screens. `src/lib/sample.ts` — sample trip and scenarios.
   - `src/lib/state.svelte.ts` — app state; trips and chats saved to localStorage.
-  - Look: Airbnb-like, light only (white, coral `--brand`, DM Sans). Tokens in `src/app.css`.
+  - Look: light only, colours and fonts from the team pitch deck (navy text, teal `--brand`, orange `--alert`, light-teal cards; Trebuchet MS titles, Calibri/Carlito body). Tokens in `src/app.css`.
 
 ## Commands
 - Back end: `cd backend && source .venv/bin/activate && export GEMINI_API_KEY=... && uvicorn main:app --reload --port 8000`

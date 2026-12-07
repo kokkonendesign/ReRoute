@@ -9,7 +9,7 @@
 
 <div class="screen">
 	<header class="top">
-		<h1 class="screen-title">Trips</h1>
+		<h1 class="brand"><img src="/logo.png" alt="ReRoute, your trip recovery assistant" width="624" height="156" /></h1>
 		<div class="actions">
 			<button class="icon-btn" aria-label="Settings" onclick={() => (app.sheet = { kind: 'settings' })}>
 				<Icon name="settings" size={20} />
@@ -51,7 +51,7 @@
 			{#if app.ready}
 				<div class="empty">
 					<h3>No trips yet</h3>
-					<p class="muted">Paste your booking confirmations and Trip Rescue groups them into a trip.</p>
+					<p class="muted">Paste your booking confirmations and ReRoute groups them into a trip.</p>
 				</div>
 			{:else}
 				<div class="skeleton"></div>
@@ -70,6 +70,15 @@
 		overflow-y: auto;
 		overscroll-behavior: contain;
 		padding: calc(16px + var(--safe-top)) 20px 24px;
+	}
+	.brand {
+		margin: 0;
+		line-height: 0;
+	}
+	.brand img {
+		display: block;
+		height: 44px;
+		width: auto;
 	}
 	.top {
 		display: flex;
@@ -141,7 +150,7 @@
 		justify-content: center;
 		gap: 8px;
 		min-height: 64px;
-		border: 1px dashed #b0b0b0;
+		border: 1px dashed var(--line-strong);
 		border-radius: var(--radius);
 		font-weight: 600;
 	}

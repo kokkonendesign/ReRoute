@@ -64,7 +64,7 @@
 		bind:value={app.composer}
 		rows="1"
 		placeholder={listening ? 'Listening…' : 'Describe what went wrong…'}
-		aria-label="Message to Trip Rescue"
+		aria-label="Message to ReRoute"
 		onkeydown={keydown}
 	></textarea>
 	{#if micOk}
@@ -90,7 +90,7 @@
 		align-items: end;
 		gap: 4px;
 		padding: 5px 5px 5px 16px;
-		border: 1px solid #b0b0b0;
+		border: 1px solid var(--line-strong);
 		border-radius: 26px;
 		background: var(--bg);
 	}
@@ -129,12 +129,13 @@
 		width: 40px;
 		height: 40px;
 		border-radius: 50%;
-		background: var(--brand-grad);
+		background: var(--orange);
 		color: #fff;
 	}
 	.send:disabled {
-		background: var(--line);
-		color: var(--mute);
+		/* Still reads as orange while there is nothing to send. */
+		background: var(--alert-bg);
+		color: color-mix(in srgb, var(--orange) 55%, #fff);
 		opacity: 1;
 	}
 	.note {

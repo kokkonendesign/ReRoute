@@ -173,7 +173,7 @@
 		border-radius: var(--radius);
 		border: 1px solid var(--line);
 		background: var(--bg);
-		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+		box-shadow: 0 2px 8px rgba(11, 37, 69, 0.05);
 	}
 	.opt.rec {
 		border: 2px solid var(--ink);
@@ -197,6 +197,7 @@
 		font-weight: 600;
 	}
 	.times {
+		font-family: var(--font-head);
 		display: flex;
 		align-items: center;
 		gap: 4px;

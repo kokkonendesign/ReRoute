@@ -65,7 +65,7 @@
 		position: absolute;
 		inset: 0;
 		z-index: 40;
-		background: rgba(0, 0, 0, 0.45);
+		background: rgba(11, 37, 69, 0.45);
 		cursor: default;
 	}
 	.sheet {
@@ -79,7 +79,7 @@
 		grid-template-rows: auto auto minmax(0, 1fr) auto;
 		background: var(--bg);
 		border-radius: 20px 20px 0 0;
-		box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.18);
+		box-shadow: 0 -8px 30px rgba(11, 37, 69, 0.18);
 		padding-bottom: var(--safe-bottom);
 	}
 	.grab {

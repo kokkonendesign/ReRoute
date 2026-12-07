@@ -67,7 +67,7 @@
 		width: 22px;
 		height: 22px;
 		border-radius: 50%;
-		border: 1px solid #b0b0b0;
+		border: 1px solid var(--line-strong);
 	}
 	.on .radio {
 		border: 7px solid var(--ink);

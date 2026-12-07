@@ -29,7 +29,7 @@
 
 <div class="screen">
 	<h1 class="screen-title">Drafts</h1>
-	<p class="muted intro">Messages Trip Rescue wrote for you: late arrivals, claims, complaints. Review, then copy or share.</p>
+	<p class="muted intro">Messages ReRoute wrote for you: late arrivals, claims, complaints. Review, then copy or share.</p>
 
 	{#each drafts as row (row.id)}
 		<button class="row" onclick={() => (app.sheet = { kind: 'draft', draft: row.draft, tripName: row.tripName })}>

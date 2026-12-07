@@ -79,7 +79,7 @@
 			margin: 20px auto;
 			border-radius: 34px;
 			border: 1px solid var(--line);
-			box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+			box-shadow: 0 30px 80px rgba(11, 37, 69, 0.2);
 		}
 	}
 </style>

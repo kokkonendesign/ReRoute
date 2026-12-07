@@ -1,6 +1,6 @@
 {
-	"name": "Trip Rescue",
-	"short_name": "Trip Rescue",
+	"name": "ReRoute — your trip recovery assistant",
+	"short_name": "ReRoute",
 	"description": "Help when a trip goes wrong: options, rights and the message to send.",
 	"start_url": "/",
 	"display": "standalone",

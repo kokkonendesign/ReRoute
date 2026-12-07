@@ -1,23 +1,36 @@
-/* Trip Rescue — mobile app look, in the spirit of travel apps like Airbnb:
-   white surfaces, one coral accent, big friendly titles, rounded cards,
-   soft shadows, bottom tab bar and bottom sheets. */
+/* Trip Rescue — mobile app look. Colours and type follow the team pitch deck
+   (NextLeg_Team2_Pitch): navy text, slate secondary text, teal for actions and
+   highlights, orange for what went wrong, light-teal cards; Trebuchet MS for
+   titles and numbers, Calibri for body text. */
 :root {
 	color-scheme: light;
+	/* Deck theme colours */
+	--navy: #0b2545; /* dk1: text */
+	--slate: #4a6178; /* dk2: secondary text */
+	--teal: #0b7a7d; /* accent1: actions, icons, numbers */
+	--teal-link: #0b6e8a; /* hlink */
+	--orange: #d2561f; /* accent2: problems, highlights */
+	--teal-light: #e8f3f4; /* lt2: cards */
+	--navy-deep: #13315c; /* accent6 */
+
 	--bg: #ffffff;
-	--soft: #f7f7f7;
-	--ink: #222222;
-	--mute: #6a6a6a;
-	--line: #ebebeb;
-	--brand: #ff385c;
-	--brand-ink: #e00b41;
-	--brand-grad: linear-gradient(to right, #e61e4d 0%, #e31c5f 50%, #d70466 100%);
-	--alert: #c13515;
-	--alert-bg: #fff1ec;
-	--shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+	--soft: var(--teal-light);
+	--ink: var(--navy);
+	--mute: var(--slate);
+	--line: #d5e5e8;
+	--line-strong: #a9bfc6;
+	--brand: var(--teal);
+	--brand-ink: var(--teal-link);
+	--brand-grad: linear-gradient(to right, #0b7a7d 0%, #0b6e8a 100%);
+	--alert: #b4471a; /* orange darkened for small text on --alert-bg */
+	--alert-bg: #fcefe8;
+	--shadow: 0 6px 20px rgba(11, 37, 69, 0.12);
 	--radius: 14px;
 	--safe-top: env(safe-area-inset-top, 0px);
 	--safe-bottom: env(safe-area-inset-bottom, 0px);
-	--font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	/* Calibri where installed; Carlito (metric-compatible) is loaded as the web fallback. */
+	--font: Calibri, Carlito, 'Segoe UI', system-ui, -apple-system, sans-serif;
+	--font-head: 'Trebuchet MS', 'Lucida Grande', 'Segoe UI', system-ui, sans-serif;
 }
 
 * {
@@ -32,7 +45,7 @@ body {
 }
 
 body {
-	background: #ececec;
+	background: #dcebee;
 	color: var(--ink);
 	font: 16px/1.45 var(--font);
 	-webkit-font-smoothing: antialiased;
@@ -45,6 +58,8 @@ h2,
 h3,
 h4 {
 	margin: 0;
+	font-family: var(--font-head);
+	font-weight: 700;
 	line-height: 1.15;
 	text-wrap: balance;
 }

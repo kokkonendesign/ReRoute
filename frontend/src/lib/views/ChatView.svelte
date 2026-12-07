@@ -97,7 +97,7 @@
 					<span class="avatar"><Icon name="sparkle" size={16} /></span>
 					<div class="waiting">
 						<p class="calm">I'll help you. Take it easy — I'm checking your bookings now.</p>
-						<div class="typing" aria-label="Trip Rescue is working out your options"><i></i><i></i><i></i></div>
+						<div class="typing" aria-label="ReRoute is working out your options"><i></i><i></i><i></i></div>
 					</div>
 				</div>
 			{/if}
