@@ -1,0 +1,221 @@
+/* Trip Rescue — mobile app look, in the spirit of travel apps like Airbnb:
+   white surfaces, one coral accent, big friendly titles, rounded cards,
+   soft shadows, bottom tab bar and bottom sheets. */
+:root {
+	color-scheme: light;
+	--bg: #ffffff;
+	--soft: #f7f7f7;
+	--ink: #222222;
+	--mute: #6a6a6a;
+	--line: #ebebeb;
+	--brand: #ff385c;
+	--brand-ink: #e00b41;
+	--brand-grad: linear-gradient(to right, #e61e4d 0%, #e31c5f 50%, #d70466 100%);
+	--alert: #c13515;
+	--alert-bg: #fff1ec;
+	--shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+	--radius: 14px;
+	--safe-top: env(safe-area-inset-top, 0px);
+	--safe-bottom: env(safe-area-inset-bottom, 0px);
+	--font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+	min-width: 0;
+}
+
+html,
+body {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	background: #ececec;
+	color: var(--ink);
+	font: 16px/1.45 var(--font);
+	-webkit-font-smoothing: antialiased;
+	-webkit-tap-highlight-color: transparent;
+	overscroll-behavior: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	margin: 0;
+	line-height: 1.15;
+	text-wrap: balance;
+}
+
+p {
+	margin: 0;
+}
+
+a {
+	color: inherit;
+}
+
+button {
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: 0;
+	padding: 0;
+	cursor: pointer;
+	-webkit-user-select: none;
+	user-select: none;
+	touch-action: manipulation;
+}
+
+button:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+input,
+select,
+textarea {
+	font: inherit;
+	font-size: 16px; /* 16px stops iOS zooming into fields */
+	color: var(--ink);
+	background: var(--bg);
+	border: 1px solid #b0b0b0;
+	border-radius: 10px;
+}
+
+input,
+select {
+	min-height: 52px;
+	padding: 0 14px;
+	width: 100%;
+}
+
+textarea {
+	padding: 12px 14px;
+	width: 100%;
+	resize: none;
+}
+
+:focus-visible {
+	outline: 2px solid var(--ink);
+	outline-offset: 2px;
+}
+
+/* ---------- shared bits ---------- */
+
+.btn-primary {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 48px;
+	padding: 0 22px;
+	border-radius: 10px;
+	background: var(--brand-grad);
+	color: #fff;
+	font-weight: 600;
+}
+
+.btn-outline {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 44px;
+	padding: 0 18px;
+	border-radius: 10px;
+	border: 1px solid var(--ink);
+	font-weight: 600;
+}
+
+.chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 36px;
+	padding: 0 14px;
+	border-radius: 999px;
+	border: 1px solid var(--line);
+	background: var(--bg);
+	font-size: 14px;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.icon-btn {
+	display: grid;
+	place-items: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+}
+
+.muted {
+	color: var(--mute);
+}
+
+.small {
+	font-size: 14px;
+}
+
+.screen-title {
+	font-size: 30px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+.scroll-x {
+	display: flex;
+	gap: 8px;
+	overflow-x: auto;
+	scrollbar-width: none;
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+}
+
+.scroll-x::-webkit-scrollbar {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* ---------- chat (shared by ChatView and PlanMessage) ---------- */
+
+.ai-row {
+	display: grid;
+	grid-template-columns: 30px minmax(0, 1fr);
+	gap: 10px;
+	align-items: start;
+}
+
+.avatar {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	background: var(--brand-grad);
+	color: #fff;
+}
+
+.avatar.err {
+	background: var(--alert-bg);
+	color: var(--alert);
+}
+
+.msg-time {
+	display: block;
+	margin-top: 4px;
+	font-size: 12px;
+	color: var(--mute);
+}
